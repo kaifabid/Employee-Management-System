@@ -1,0 +1,173 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+#header {
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+#header h1 {
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 0.8rem 1.2rem;
+  border-bottom: 2px solid #ddd;
+}
+
+#title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #0077b6;
+}
+
+#bars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+#bars select,
+#bars input {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+#bars select:hover,
+#bars input:focus {
+  border-color: #0077b6;
+  box-shadow: 0 0 4px #0077b6;
+}
+
+/* Main Content */
+.main-content {
+  padding: 1.5rem;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+thead {
+  background: #0077b6;
+  color: white;
+}
+
+th, td {
+  padding: 10px 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+tbody tr:hover {
+  background: #e3f2fd;
+  transition: 0.3s ease;
+}
+
+/* Buttons */
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #0077b6;
+  color: white;
+  font-size: 0.9rem;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #00b4d8;
+  transform: scale(1.05);
+}
+
+div button {
+  margin: 1.2rem;
+  padding: 10px 16px;
+  font-size: 1rem;
+  background: #0096c7;
+}
+
+/* Footer */
+footer {
+  background: #f1f1f1;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  border-top: 1px solid #ddd;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #bars {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  table {
+    font-size: 0.85rem;
+  }
+
+  th, td {
+    padding: 8px;
+  }
+
+  button {
+    font-size: 0.8rem;
+    padding: 5px 10px;
+  }
+
+  div button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  #header h1 {
+    font-size: 1.4rem;
+  }
+
+  #title {
+    font-size: 1.1rem;
+  }
+
+  table {
+    font-size: 0.75rem;
+  }
+
+  th, td {
+    padding: 6px;
+  }
+}
