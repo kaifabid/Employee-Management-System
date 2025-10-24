@@ -20,6 +20,19 @@ The admin can:
 
 This project demonstrates React (frontend) + Spring Boot (backend APIs) + MySQL (database) integration in a real-world application.
 
+    
+  ![1](https://github.com/user-attachments/assets/4dba7aa5-2ba5-45ea-98a7-9918c5620a9a)
+
+
+![2](https://github.com/user-attachments/assets/d8349d52-5909-46bf-9d1d-598327c3421e)
+
+
+  
+![3](https://github.com/user-attachments/assets/032ee1a9-c1bf-4ad4-93a4-ee82e56c2698)
+
+
+
+
 🚀 Tech Stack
 
 Frontend: React, HTML, CSS, JavaScript
